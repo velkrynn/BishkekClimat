@@ -2,7 +2,7 @@
 
 Responsive landing page for air conditioning installation, repair, and maintenance services.
 
-![Preview](./preview.png)
+<img src="./preview.png" alt="Preview" width="500">
 
 ## Tech Stack
 - **Frontend:** HTML5, CSS3, JavaScript
