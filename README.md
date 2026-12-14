@@ -1,6 +1,7 @@
 # BishkekClimat
 
 Responsive landing page for air conditioning installation, repair, and maintenance services.
+(Phone number is not real in this version of website)
 
 <img src="./preview.png" alt="Preview" width="500">
 
