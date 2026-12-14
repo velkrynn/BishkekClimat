@@ -10,6 +10,6 @@ Responsive landing page for air conditioning installation, repair, and maintenan
 
 ## Local Run
 ```bash
-git clone [https://github.com/velkrynn/BishkekClimat.git](https://github.com/velkrynn/BishkekClimat.git)
+git clone https://github.com/velkrynn/BishkekClimat.git
 cd BishkekClimat
 # Open index.html in browser or serve via Nginx container
