@@ -1,0 +1,518 @@
+:root {
+  --primary: #007bff;
+  --dark: #1a1a1a;
+  --light: #f8f9fa;
+  --white: #ffffff;
+  --gray: #6c757d;
+  --success: #25d366;
+  -webkit-tap-highlight-color: transparent;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  color: var(--dark);
+  line-height: 1.5;
+  background-color: var(--white);
+}
+
+.container {
+  padding: 0 20px;
+}
+
+/* Header */
+.header {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  background: white;
+  z-index: 1000;
+}
+
+.header-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.2rem;
+}
+
+.logo span {
+  color: var(--primary);
+}
+
+.whatsapp {
+  background: var(--success);
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+/* Hero Section */
+.hero {
+  padding: 60px 0;
+  text-align: center;
+  background: linear-gradient(180deg, #eef5ff 0%, #ffffff 100%);
+}
+
+.hero_title {
+  font-size: 2rem;
+  line-height: 1.2;
+  margin-bottom: 15px;
+  color: var(--dark);
+}
+
+.hero_subtitle {
+  color: var(--gray);
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+.hero_actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Кнопки в Hero */
+.call-master,
+.check-prices {
+  padding: 16px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  text-align: center;
+  transition: 0.3s;
+  display: block;
+  scroll-behavior: smooth;
+}
+
+.call-master {
+  background: var(--primary);
+  color: white;
+}
+
+.check-prices {
+  border: 2px solid var(--primary);
+  color: var(--primary);
+}
+
+/* Prices Section */
+.prices {
+  padding: 40px 0;
+}
+
+.section-title {
+  margin-bottom: 25px;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.price-card {
+  background: var(--light);
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: 0.3s;
+}
+
+.price-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+  color: var(--dark);
+}
+
+.price-card p {
+  font-size: 0.9rem;
+  color: var(--gray);
+}
+
+.price-card__value {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+/* Footer */
+.footer {
+  margin-top: 10px;
+  padding: 30px 0;
+  background: var(--light);
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--gray);
+  border-top: 1px solid #eee;
+}
+
+
+/* Адаптация для мобильных устройств */
+@media (max-width: 768px) {
+  .carousel-slide img {
+    height: 300px;
+  }
+
+  .btn-prev,
+  .btn-next {
+    width: 34px;
+    height: 34px;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(4px);
+  }
+
+  .btn-prev {
+    left: 8px;
+  }
+
+  .btn-next {
+    right: 8px;
+  }
+
+  .dots {
+    margin-top: 10px;
+    gap: 10px;
+  }
+
+  .dot {
+    width: 10px;
+    height: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .carousel-slide img {
+    height: 300px;
+  }
+}
+
+.price-card__info a {
+  text-decoration: none;
+  color: #007bff;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.price-section {
+  padding: 40px 15px;
+  background-color: #f9f9f9;
+  font-family: sans-serif;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+.price-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.price-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  border: 1px solid #eee;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.price-card h3 {
+  margin-top: 0;
+  font-size: 1.2rem;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tag {
+  font-size: 0.7rem;
+  background: #e7f3ff;
+  color: #007bff;
+  padding: 4px 8px;
+  border-radius: 20px;
+  text-transform: uppercase;
+}
+
+.model-list {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 0;
+}
+
+.model-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px dashed #eee;
+}
+
+.model-list li:last-child {
+  border-bottom: none;
+}
+
+.model-list strong {
+  color: #2c3e50;
+  font-size: 1.1rem;
+}
+
+.phone-link {
+  display: inline-block;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #007bff;
+  text-decoration: none;
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: 2px solid #007bff;
+  border-radius: 50px;
+  transition: 0.3s;
+}
+
+.phone-link:hover {
+  background: #007bff;
+  color: #fff;
+}
+
+@media (max-width: 480px) {
+  .price-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .phone-link {
+    font-size: 1.2rem;
+  }
+}
+
+.card-subtitle {
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: -5px;
+  margin-bottom: 15px;
+}
+
+.promo-box {
+  margin-top: 15px;
+  padding: 10px;
+  background: #fff9e6;
+  border-left: 4px solid #f1c40f;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.info-card {
+  background: #eef2f3;
+}
+
+@media (max-width: 480px) {
+  .price-card h3 {
+    font-size: 1.1rem;
+  }
+  .model-list li span {
+    max-width: 70%;
+  }
+}
+
+/* Основная секция цен */
+.price-section {
+  padding: 60px 15px;
+  background-color: #f4f7f6; /* Светлый приятный фон */
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #2c3e50;
+  margin-bottom: 40px;
+}
+
+.price-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+  margin-bottom: 50px;
+}
+
+/* Карточка товара */
+.price-card {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 24px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+  border: 1px solid #eef2f3;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  position: relative;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.price-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.price-card.featured {
+  border: 2px solid #3498db;
+}
+
+.price-card.featured::after {
+  content: "ХИТ ПРОДАЖ";
+  position: absolute;
+  top: -12px;
+  right: 20px;
+  background: #3498db;
+  color: #fff;
+  font-size: 10px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+/* Заголовки в карточках */
+.price-card h3 {
+  margin: 0 0 15px 0;
+  font-size: 1.25rem;
+  color: #34495e;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.price-card h3 small {
+  font-size: 0.8rem;
+  color: #7f8c8d;
+  font-weight: normal;
+}
+
+.card-subtitle {
+  font-size: 0.9rem;
+  color: #95a5a6;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.tag {
+  font-size: 0.7rem;
+  padding: 3px 8px;
+  background: #ebf5fb;
+  color: #3498db;
+  border-radius: 4px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+/* Список моделей */
+.model-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.model-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #f1f1f1;
+}
+
+.model-list li:last-child {
+  border-bottom: none;
+}
+
+.model-list span {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.model-list strong {
+  font-size: 1.05rem;
+  color: #2c3e50;
+}
+
+.info-card {
+  background: #fdfefe;
+  border: 1px dashed #bdc3c7;
+}
+
+.info-card strong {
+  color: #27ae60;
+}
+
+.gallery-masonry {
+  /* Разбиваем на 3 колонки для ПК */
+  column-count: 3;
+  /* Расстояние между колонками */
+  column-gap: 15px;
+  width: 100%;
+}
+
+.gallery-item {
+  /* Чтобы карточка не разрывалась между колонками */
+  break-inside: avoid;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f0f0f0;
+}
+
+.gallery-item img {
+  width: 100%;    /* Растягиваем на всю ширину колонки */
+  height: auto;   /* Высота остается РОДНОЙ (какая есть у фото) */
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+/* Адаптив для планшетов */
+@media (max-width: 768px) {
+  .gallery-masonry {
+    column-count: 2; /* 2 колонки */
+  }
+}
+
+/* Адаптив для мобильных */
+@media (max-width: 480px) {
+  .gallery-masonry {
+    column-count: 1; /* 1 колонка — фотки просто идут одна за другой по высоте */
+  }
+}
